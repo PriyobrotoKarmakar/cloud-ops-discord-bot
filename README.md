@@ -1,6 +1,8 @@
 # ☁️ Cloud & DevOps AI Bot
 
-An intelligent Discord bot powered by **Google's Gemini 2.5 Flash**, designed to assist communities with Cloud Computing, DevOps, and Infrastructure-as-Code queries.
+An intelligent Discord bot powered by **Google's Gemini 1.5 Flash**, designed to assist communities with Cloud Computing, DevOps, and Infrastructure-as-Code queries.
+
+![Cloud Ops Bot Preview](preview.png)
 
 ## 🚀 Features
 
